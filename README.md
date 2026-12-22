@@ -4,7 +4,7 @@ The code is only half of it. What I really want to show is the **thinking** (yes
 
 * [Mac OS Agent](https://github.com/mozzam123/macos-ai-agent) : Clicking around to open apps and hunt for files gets old fast. So now I press a hotkey and just ask, even for multi-step tasks. It checks with me before anything risky, because "I think you said delete" isn't good enough.
   
-* [Linkedin AI Agent](https://github.com/mozzam123/linkedin_ai_agent) : Showing up consistently on LinkedIn is hard when the blank post box keeps winning. So this agent drafts posts, critiques its own work and suggests comments, leaving me fewer excuses to disappear.
+* [Linkedin AI Agent](https://github.com/mozzam123/linkedin_ai_agent) : Showing up on LinkedIn consistently is hard. So my agent drafts posts, critiques them and suggests comments. PS: I still do the posting myself.
 
 * [Job Application Copilot](https://github.com/mozzam123/job-application-copilot) : "Why do you want to work here?" is easy to answer with confident nonsense. So this Chrome extension uses RAG to pull evidence from my own GitHub projects, and it never hits submit: that call stays mine.
 
